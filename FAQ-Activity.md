@@ -1,4 +1,4 @@
-FAQ Activity provides questions & answers regarding 3D PassGo:
+PassGoFAQActivity provides questions & answers regarding 3D PassGo:
 
 
 **What is PassGo?**
