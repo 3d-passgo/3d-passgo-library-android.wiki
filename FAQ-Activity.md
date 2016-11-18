@@ -1,3 +1,6 @@
+FAQ Activity provides questions & answers regarding 3D PassGo:
+
+
 **What is PassGo?**
 
 PassGo is a graphical password scheme derived from the "Go Game", an accent Chinese game, and that is where the name comes from.
