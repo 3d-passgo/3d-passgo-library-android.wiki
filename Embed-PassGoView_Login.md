@@ -25,9 +25,15 @@ We also recommend adding a textview (this is optional), called “PassGo_Info_Te
     android:text="@string/ENTER_PASSGO"/>
 ```
 
+<br>
+
 <p align="center">
-<img src=https://github.com/3d-passgo/3d-passgo-library-android/blob/master/images/p_login.jpg>
+<img src="https://github.com/3d-passgo/3d-passgo-library-android/blob/master/images/login_1.jpg">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://github.com/3d-passgo/3d-passgo-library-android/blob/master/images/login_2.jpg">
 </p>
+
+<br>
 
 There is an interface in the class of PassGoView_Login called onPassGoListener, through which the login activity containing the view can retrieve following info whenever there is a penup event (namely the touch finger is lift up from the screen) inside the view:
   * password - the encoding of PassGo in the format of a string such as 020301000000020302030201000000
