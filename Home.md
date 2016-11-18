@@ -12,7 +12,7 @@ PassGoView_Login is the view placed in a login page so a user can enter PassGo. 
 ```
 
 
-We also recommend adding a textview (this is an option), called “PassGo_Info_TextView” for example, above the view, providing guidance information, such as:
+We also recommend adding a textview (this is optional), called “PassGo_Info_TextView” for example, above the view, providing guidance information, such as:
 * Please enter your PassGo
 * PassGo entered is wrong, try again
 * Too many failed attempts, delay 30 seconds
