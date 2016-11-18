@@ -28,7 +28,7 @@ We also recommend adding a textview (this is optional), called “PassGo_Info_Te
 ```
 
 <p align="center">
-<img src=https://github.com/3d-passgo/3d-passgo-library-android/blob/master/images/sample_1.jpg>
+<img src=https://github.com/3d-passgo/3d-passgo-library-android/blob/master/images/p_login.jpg>
 </p>
 
 There is an interface in the class of PassGoView_Login called onPassGoListener, through which the login activity containing the view can retrieve following info whenever there is a penup event (namely the touch finger is lift up from the screen) inside the view:
