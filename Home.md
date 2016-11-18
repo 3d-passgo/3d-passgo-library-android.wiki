@@ -1,7 +1,4 @@
-Welcome to the 3d-passgo-library wiki!
-
-
-**How to embed PassGoView_Login?**
+##How to embed PassGoView_Login?
 
 PassGoView_Login is the view placed in a login page so a user can enter PassGo. We recommend it is placed on the bottom of the screen with a square shape(height=width), for example,
 
@@ -34,7 +31,12 @@ We also recommend adding a textview (this is an option), called “PassGo_Info_T
 <img src=https://github.com/3d-passgo/3d-passgo-library-android/blob/master/images/sample_1.jpg>
 </p>
 
-There is an interface in the class of PassGoView_Login called onPassGoListener, through which the login activity containing the view can retrieve following info whenever there is a penup event (namely the touch finger is lift up from the screen) inside the view. Following is an example in the login activity where the activity detects the entered PassGo, if it is correct or wrong compared to the stored passgo, and show related info in the textview.
+There is an interface in the class of PassGoView_Login called onPassGoListener, through which the login activity containing the view can retrieve following info whenever there is a penup event (namely the touch finger is lift up from the screen) inside the view:
+  * password - the encoding of PassGo in the format of a string such as 020301000000020302030201000000
+  * mIfWrongPassGo - true if passgo entered does not match the passgo stored in SharedPeferences (this does not necessarily mean it is a wrong passgo, i.e., a passgo might contain multiple strokes and it has not completely entered yet)
+  * mIfCorrectPassGo - true if if passgo entered matches the passgo stored in SharedPeferences
+
+Following is an example in a login activity where the activity interacts with the view, and shows related info in the textview.
 
     mInfoTextview = (TextView) findViewById(R.id.Info_TEXTVIEW);
     mPassGoView_Login = (PassGoView_Login)findViewById(R.id.PassGoView_Login);
