@@ -90,3 +90,5 @@ Following is an example in a login activity where the activity interacts with th
             }
         }
     });
+
+The developer might want to save passgo to somewhere else, either a local db or on the internet. In these cases, the developer can retrieve the passgo encoding (a string), and save to the place preferred.
