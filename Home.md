@@ -1,4 +1,83 @@
 Welcome to the 3d-passgo-library wiki!
 
 
-under construction, coming soon.
+**How to embed PassGoView_Login?**
+
+PassGoView_Login is the view placed in a login page so a user can enter PassGo. We recommend it is placed on the bottom of the screen with a square shape(height=width), for example,
+
+```xml
+<net.passgo.passgo3d.PassGoView_Login
+    android:id="@+id/PassGoView_Login"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_alignParentBottom="true"
+    android:layout_centerHorizontal="true" />
+```
+
+
+We also recommend adding a textview (this is an option), called “PassGo_Info_TextView” for example, above the view, providing guidance information, such as:
+* Please enter your PassGo
+* PassGo entered is wrong, try again
+* Too many failed attempts, delay 30 seconds
+
+```xml
+<TextView
+    android:id="@+id/PassGo_Info_TextView"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_centerHorizontal="true"
+    android:layout_above="@id/PassGoView_Login"
+    android:text="@string/ENTER_PASSGO"/>
+```
+
+
+There is an interface in the class of PassGoView_Login called onPassGoListener, through which the login activity containing the view can retrieve following info whenever there is a penup event (namely the touch finger is lift up from the screen) inside the view. Following is an example in the login activity where the activity detects the entered PassGo, if it is correct or wrong compared to the stored passgo, and show related info in the textview.
+
+    mInfoTextview = (TextView) findViewById(R.id.Info_TEXTVIEW);
+    mPassGoView_Login = (PassGoView_Login)findViewById(R.id.PassGoView_Login);
+
+    mPassGoView_Login.setOnPassGoListener(new PassGoView_Login.onPassGoListener() {
+
+        @Override
+        public void onPassGoDetected(String password, boolean mIfWrongPassGo, boolean mIfCorrectPassGo) {
+            
+
+            if (!mIfWrongPassGo) { // if passgo entered is not wrong (it may not be wrong, i.e., a passgo might contain multiple strokes and passgo so far only partially entered)
+
+                if (mIfCorrectPassGo) { //if passgo entered is right
+                    PassGoGlobalData.Wrong_PassGo_Count=0;
+                    Intent intent = new Intent(mContext, theNextActivity.class);
+                    startActivity(intent); // authentication done, login
+                    finish();
+
+                }
+
+            } else { // if passgo entered is wrong
+
+                mInfoTextview.setVisibility(View.VISIBLE);
+
+                if (PassGoGlobalData.Wrong_PassGo_Count > mPassGoView_Login.mAllowedTryTime) { // if failed too many times
+                
+                    mInfoTextview.setText("delay 30 seconds");
+                    new CountDownTimer(mPassGoView_Login.mFreezeTime, 1000) {  // freeze 30 seconds
+
+                        @Override
+                        public void onTick(long m) {}
+                        @Override
+                        public void onFinish() { mInfoTextview.setVisibility(View.INVISIBLE); } }.start();
+
+
+                } else { // if not failed more than allowed times
+
+                    mInfoTextview.setText(R.string.LOGIN_ERROR);
+
+                    new CountDownTimer(mPassGoView_Login.mWrongPassGoLastTime * 3, 100) { // make passgo entered to gray color for half second, and then clear it
+
+                        @Override
+                        public void onTick(long m) {}
+                        @Override
+                        public void onFinish() {mInfoTextview.setVisibility(View.INVISIBLE);}}.start();
+                }
+            }
+        }
+    });
