@@ -6,3 +6,4 @@
 * [Change PassGo Activity](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Change-PassGo-Activity)
 * [Style Activity](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Style-Activity)
 * [FAQ Activity](https://github.com/3d-passgo/3d-passgo-library-android/wiki/FAQ-Activity)
+* [PassGo Encoding](https://github.com/3d-passgo/3d-passgo-library-android/wiki/PassGo-encoding)
