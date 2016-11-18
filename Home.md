@@ -2,8 +2,8 @@
 
 ##Resources
 
-* [Set up & change PassGo](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Set-up-&-change-PassGo)
 * [Embed PassGoView_Login](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Embed-PassGoView_Login)
-* [Style](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Style)
-* [FAQ](https://github.com/3d-passgo/3d-passgo-library-android/wiki/FAQ)
+* [change PassGo Activity](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Change-PassGo-Activity)
+* [Style Activity](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Style-Activity)
+* [FAQ Activity](https://github.com/3d-passgo/3d-passgo-library-android/wiki/FAQ-Activity)
 * 
