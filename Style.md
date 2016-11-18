@@ -16,5 +16,7 @@
 <img src="https://github.com/3d-passgo/3d-passgo-library-android/blob/master/images/style_1.jpg">
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://github.com/3d-passgo/3d-passgo-library-android/blob/master/images/style_2.jpg">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</p><br>
+<p>
 <img src="https://github.com/3d-passgo/3d-passgo-library-android/blob/master/images/style_3.jpg">
+</p>
