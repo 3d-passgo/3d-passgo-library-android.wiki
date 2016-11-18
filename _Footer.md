@@ -1,1 +1,1 @@
-<p align=center>[passgo.net](http://passgo.net)</P>
+[passgo.net](http://passgo.net)
