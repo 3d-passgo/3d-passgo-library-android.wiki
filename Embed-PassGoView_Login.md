@@ -1,4 +1,4 @@
-PassGoView_Login is a view which should be placed in a login page so a user can enter PassGo. We recommend it is placed on the bottom of the screen with a square shape(height=width), for example,
+PassGoView_Login is a view which should be placed in a login page so a user can enter PassGo to login. We recommend it is placed on the bottom of the screen with a square shape(height=width), for example,
 
 ```xml
 <net.passgo.passgo3d.PassGoView_Login
@@ -10,7 +10,7 @@ PassGoView_Login is a view which should be placed in a login page so a user can 
 ```
 
 
-We also recommend adding a textview (this is optional), called “PassGo_Info_TextView” for example, above the view, providing guidance information, such as:
+We also recommend adding a textview (optional), called “PassGo_Info_TextView” for example, above the view, providing guidance information, such as:
 * Please enter your PassGo
 * PassGo entered is wrong, try again
 * Too many failed attempts, delay 30 seconds
