@@ -5,15 +5,15 @@
 
 * AuthenticateActivity.java
 
-    Requires a user to authenticate first with his/her passgo, and then call ChangePassGoActivity if success.
+    eequires a user to authenticate first with his/her passgo, and then call ChangePassGoActivity if success.
 
 * ChangePINActivity.java
 
-    We optionally provide a PIN authentication method.
+    we optionally provide a PIN authentication method.
 
 * ChangePassGoActivity.java
 
-     A user can set up or change his/her passgo directly.
+     a user can set up or change his/her passgo directly.
 
 * ColorPickerPanelView.java
 
@@ -25,7 +25,7 @@
 
 * PassGo.java
 
-    A class contains methods to get info with a passgo.
+    a class contains methods to get info with a passgo.
 
 * PassGoFAQActivity.java
 
@@ -33,7 +33,7 @@
 
 * PassGoGlobalData.java
 
-    Contain Global Data.
+    contain Global Data.
 
 * PassGoStyleActivity.java
 
@@ -43,20 +43,20 @@
 
 * PassGoView.java
 
-    An abstract class View for PassGo.
+    an abstract class View for PassGo.
 
 * PassGoView_Change.java
 
-    A subclass of PassGoView, is used in ChangePassGoActivity.java.
+    a subclass of PassGoView, is used in ChangePassGoActivity.java.
 
 * PassGoView_Login.java
 
-    A subclass of PassGoView, is to be used in a login page.
+    a subclass of PassGoView, is to be used in a login page.
 
 * PassGoView_Style.java
 
-    A subclass of PassGoView, is used in PassGoStyleActivity.java.
+    a subclass of PassGoView, is used in PassGoStyleActivity.java.
 
 * SelectGridSizeActivity.java
 
-    Used by ChangePassGoActivity.java.
+    used by ChangePassGoActivity.java.
