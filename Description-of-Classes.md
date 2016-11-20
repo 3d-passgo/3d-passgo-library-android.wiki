@@ -45,7 +45,10 @@
 
 * PassGoView.java
 
-    an abstract class View for PassGo.
+    an abstract class which is the superclass for
+  * PassGoView_Login
+  * PassGoView_Change
+  * PassGoView_Style
 
 * PassGoView_Change.java
 
