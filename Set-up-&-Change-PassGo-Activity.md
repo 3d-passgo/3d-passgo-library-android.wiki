@@ -13,6 +13,13 @@ above activities can be called directly:
 `	Intent intent = new Intent(context, ChangePassGoActivity.class);
 	startActivity(intent);`
 
+or 
+
+`	Intent intent = new Intent(context, AuthenticateActivity.class);
+	startActivity(intent);`
+
+When the first time a user set up his/her passgo, we should call ChangePassGoActivity as there is no stored passgo yet. Once the user set up his/her passgo, we will save it to SharedPreference with a key of PassGoGlobalData.OFFICIAL_PASSGO_PWD.
+
 <br>
 
 <p>
@@ -24,6 +31,3 @@ above activities can be called directly:
 <p>
 <img src="https://github.com/3d-passgo/3d-passgo-library-android/blob/master/images/p_change_3.jpg">
 </p>
-
-In the first time a user set up his/her passgo, we should call ChangePassGoActivity as there is no stored passgo yet. Once the user set up his/her passgo, we will save it to SharedPreference with a key of PassGoGlobalData.OFFICIAL_PASSGO_PWD.
-
