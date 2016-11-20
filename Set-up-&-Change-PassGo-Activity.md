@@ -20,6 +20,15 @@ or
 
 When the first time a user set up his/her passgo, we should call ChangePassGoActivity as there is no stored passgo yet. Once the user set up his/her passgo, we will save it to SharedPreference with a key of PassGoGlobalData.OFFICIAL_PASSGO_PWD.
 
+### passgo policy
+Like password policy, we can require a user to follow certain complexity policy for passgo, for example:
+* passgo length (the number of 3d coordinates contained in a passgo)
+* passgo stroke number
+
+We provide a class, [net.passgo.passgo3d.PassGo](https://github.com/3d-passgo/3d-passgo-library-android/blob/master/src/net/passgo/passgo3d/PassGo.java), which has methods to get above info:
+* length()
+* strokeCount()
+
 <br>
 
 <p>
