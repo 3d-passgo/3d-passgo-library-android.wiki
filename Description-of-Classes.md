@@ -5,11 +5,15 @@
 
 * AuthenticateActivity.java
 
+    Requires a user to authenticate first with his/her passgo, and then call ChangePassGoActivity if success.
 
 * ChangePINActivity.java
 
+    We optionally provide a PIN authentication method.
+
 * ChangePassGoActivity.java
 
+     A user can set up or change his/her passgo directly.
 
 * ColorPickerPanelView.java
 
@@ -21,11 +25,15 @@
 
 * PassGo.java
 
+    A class contains methods to get info with a passgo.
+
 * PassGoFAQActivity.java
 
     FAQ page.
 
 * PassGoGlobalData.java
+
+    Contain Global Data.
 
 * PassGoStyleActivity.java
 
