@@ -5,7 +5,7 @@
 
 * AuthenticateActivity.java
 
-    eequires a user to authenticate first with his/her passgo, and then call ChangePassGoActivity if success.
+    requires a user to authenticate first with his/her passgo, and then call ChangePassGoActivity if success.
 
 * ChangePINActivity.java
 
