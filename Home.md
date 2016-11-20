@@ -2,6 +2,7 @@
 
 ##Resources
 
+* [Add this library into an android app](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Add-this-library-into-an-android-app)
 * [Embed PassGoView_Login](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Embed-PassGoView_Login)
 * [Change PassGo Activity](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Change-PassGo-Activity)
 * [Style Activity](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Style-Activity)
