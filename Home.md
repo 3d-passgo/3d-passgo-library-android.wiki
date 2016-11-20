@@ -5,6 +5,7 @@ This wiki describes how to embed **3D PassGo** into an android app.
 ##Resources
 
 * [Add this library into an android app](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Add-this-library-into-an-android-app)
+* [Description of Classes](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Description-of-Classes)
 * [Set up & Change PassGo Activity](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Change-PassGo-Activity)
 * [Style Activity](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Style-Activity)
 * [Embed PassGoView_Login](https://github.com/3d-passgo/3d-passgo-library-android/wiki/Embed-PassGoView_Login)
