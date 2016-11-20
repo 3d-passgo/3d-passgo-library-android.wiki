@@ -17,3 +17,7 @@ Following activities need to be declared in Manifest.xml of the app:
             android:name="net.passgo.passgo3d.PassGoFAQActivity" />
 
 ```
+
+and import net.passgo.passgo3d in the calling activity.
+
+`import net.passgo.passgo3d.*;`
