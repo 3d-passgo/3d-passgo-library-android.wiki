@@ -1,6 +1,6 @@
 This wiki describes how to embed **3D PassGo** into an android app.
 
-**3D PassGo** could be embedded into any android app which needs user authentication. It can be used as the main authentication scheme, or as an alternative. The encoded passgo can be stored in the local SharedPreferences, or on a remote place over internet.
+**3D PassGo** could be embedded into any android app which needs user authentication. It can be used as the main authentication scheme, or as an alternative. The encoded passgo can be stored in the local SharedPreferences (default in this library), or on a remote place over internet (which needs to be implemented separately).
 
 ##Resources
 
