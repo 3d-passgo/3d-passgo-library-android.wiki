@@ -5,15 +5,15 @@
 
 * AuthenticateActivity.java
 
-    requires a user to authenticate first with his/her passgo, and then call ChangePassGoActivity if success.
+    requires a user to authenticate first with his/her existing passgo, and then call ChangePassGoActivity if success to change passgo.
 
 * ChangePINActivity.java
 
-    we optionally provide a PIN authentication method.
+    we optionally provide a PIN authentication activity.
 
 * ChangePassGoActivity.java
 
-     a user can set up or change his/her passgo directly.
+     a user can set up or change his/her passgo directly(without authentication ).
 
 * ColorPickerPanelView.java
 
@@ -25,7 +25,7 @@
 
 * PassGo.java
 
-    a class contains methods to get info with a passgo.
+    a class contains methods to get info for a passgo, such as length, strokecount, etc.
 
 * PassGoFAQActivity.java
 
@@ -33,13 +33,15 @@
 
 * PassGoGlobalData.java
 
-    contain Global Data.
+    contains Global Data.
 
 * PassGoStyleActivity.java
 
     Style page.
 
 * PassGoUtils.java
+
+    General utilities for PassGo.
 
 * PassGoView.java
 
