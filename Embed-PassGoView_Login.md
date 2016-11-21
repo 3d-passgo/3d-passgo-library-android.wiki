@@ -1,3 +1,5 @@
+### The view location
+
 PassGoView_Login is a view which should be placed in a login page so a user can enter PassGo to login. We recommend it is placed on the bottom of the screen with a square shape(height=width), for example,
 
 ```xml
@@ -9,6 +11,7 @@ PassGoView_Login is a view which should be placed in a login page so a user can 
     android:layout_centerHorizontal="true" />
 ```
 
+### PassGo Info Textview
 
 We also recommend adding a textview (optional), called “PassGo_Info_TextView” for example, above the view, providing guidance information, such as:
 * Please enter your PassGo
@@ -34,6 +37,8 @@ We also recommend adding a textview (optional), called “PassGo_Info_TextView�
 </p>
 
 <br>
+
+### Interface onPassGoListener to interact with the view
 
 There is an interface in the class of PassGoView_Login called onPassGoListener, through which the login activity containing the view can retrieve following info whenever there is a penup event (namely the touch finger is lift up from the screen) inside the view:
   * password - the encoding of PassGo in the format of a string such as 020301000000020302030201000000
