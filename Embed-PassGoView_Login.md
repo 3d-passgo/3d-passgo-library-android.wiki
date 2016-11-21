@@ -94,7 +94,7 @@ Following is an example in a login activity where the activity interacts with th
 ### Save passgo to somewhere else
 The developer might want to save passgo to somewhere else, either a local db or on the internet. In these cases, the developer can retrieve the passgo encoding (a string) as shown above, and save to any place preferred.
 
-### freeze upon many failed attempts
+### Freeze upon many failed attempts
 
 In PassGoView class, we provide two public variables
 
