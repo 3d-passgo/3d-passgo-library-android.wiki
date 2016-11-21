@@ -91,4 +91,17 @@ Following is an example in a login activity where the activity interacts with th
         }
     });
 
+### Save passgo to somewhere else
 The developer might want to save passgo to somewhere else, either a local db or on the internet. In these cases, the developer can retrieve the passgo encoding (a string), and save to the place preferred.
+
+### freeze upon many failed attempts
+
+In PassGoView class, we provide two public variables
+
+    public int mAllowedTryTime = 30;
+    public int mFreezeTime = 30000;
+
+* mAllowedTryTime defines how many times a user is allowed to enter wrong passgo before a freeze occurs
+* mFreezeTime defines how long a freeze will last once mAllowedTryTime is reached
+
+During the freeze time, the view will not respond to any user input. This is a security method to prevent brute force attack. These two variables can be modified by developers.
