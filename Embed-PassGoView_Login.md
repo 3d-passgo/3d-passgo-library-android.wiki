@@ -95,11 +95,13 @@ Following is an example in a login activity where the activity interacts with th
 The developer might want to save passgo to somewhere else, either a local db or on the internet. In these cases, the developer can retrieve the passgo encoding (a string) from 
 
 `
+
     onPassGoDetected(String password, boolean mIfWrongPassGo, boolean mIfCorrectPassGo) {
 
         // save password to somewhere else
 
     }
+
 ` 
 
 as shown above, and save to any place preferred.
