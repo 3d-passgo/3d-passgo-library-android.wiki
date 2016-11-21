@@ -92,7 +92,7 @@ Following is an example in a login activity where the activity interacts with th
     });
 
 ### Save passgo to somewhere else
-The developer might want to save passgo to somewhere else, either a local db or on the internet. In these cases, the developer can retrieve the passgo encoding (a string), and save to the place preferred.
+The developer might want to save passgo to somewhere else, either a local db or on the internet. In these cases, the developer can retrieve the passgo encoding (a string) from `onPassGoDetected(String password, boolean mIfWrongPassGo, boolean mIfCorrectPassGo)` as shown above, and save to any place preferred.
 
 ### freeze upon many failed attempts
 
