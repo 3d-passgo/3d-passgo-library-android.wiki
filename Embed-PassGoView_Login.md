@@ -101,12 +101,12 @@ The developer might want to save passgo to somewhere else, either a local db or 
 
 ### Freeze upon many failed attempts
 
-In PassGoView class, we provide two public variables
+In the PassGoView class, we provide two public variables
 
     public int mAllowedTryTime = 30;
     public int mFreezeTime = 30000;
 
-* mAllowedTryTime defines how many times a user is allowed to enter wrong passgo before a freeze occurs
-* mFreezeTime defines how long a freeze will last once mAllowedTryTime is reached
+* mAllowedTryTime (default 30 times) - defines how many times a user is allowed to enter wrong passgo before a freeze occurs
+* mFreezeTime (default 30 seconds) - defines how long a freeze will last once mAllowedTryTime is reached
 
 During the freeze time, the view will not respond to any user input. This is a security method to prevent brute force attack. These two variables can be modified by developers.
