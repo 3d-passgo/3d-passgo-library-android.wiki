@@ -110,3 +110,5 @@ In the PassGoView class, we provide two customizable public variables
 * mFreezeTime (default 30 seconds) - defines how long a freeze will last once mAllowedTryTime is reached
 
 During the freeze time, the view will not respond to any user input. This is a security method to prevent brute force attack. These two variables can be modified by developers.
+
+The calling activity can change the values of these settings.
