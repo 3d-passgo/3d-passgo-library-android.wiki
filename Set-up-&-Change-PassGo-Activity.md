@@ -2,11 +2,11 @@ We provide two ways for setting up or changing PassGo:
 
 * ChangePassGoActivity
 
-    An activity which allows a user to set up or change his/her passgo by saving the passgo to SharedPreferences.
+    An activity which allows a user to set up or change his/her passgo, and save the passgo to SharedPreferences.
 
 * AuthenticateActivity
 
-    An activity which requires a user to authenticate with passgo first, and only if success, then call ChangePassGoActivity.java to allow the user to change his/her passgo
+    An activity which requires a user to authenticate with existing passgo first, and only if success, then call ChangePassGoActivity.java to allow the user to change his/her passgo
 
 above activities can be called directly:
 
