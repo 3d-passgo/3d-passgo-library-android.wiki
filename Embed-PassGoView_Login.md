@@ -101,7 +101,7 @@ The developer might want to save passgo to somewhere else, either a local db or 
 
 ### Freeze upon many failed attempts
 
-In the PassGoView class, we provide two public variables
+In the PassGoView class, we provide two customizable public variables
 
     public int mAllowedTryTime = 30;
     public int mFreezeTime = 30000;
