@@ -1,4 +1,4 @@
-We provide two ways for changing or setting up PassGo:
+We provide two ways for setting up or changing PassGo:
 
 * ChangePassGoActivity
 
